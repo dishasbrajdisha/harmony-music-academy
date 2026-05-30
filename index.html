@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Harmony Music Academy</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* Background Image */
+body{
+    background-image:url("background.png");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+/* Header */
+header{
+    background:rgba(75,0,130,0.9);
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    font-size:42px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* Navigation */
+nav{
+    background:rgba(0,0,0,0.85);
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* Banner */
+.banner{
+    width:100%;
+    max-width:1400px;
+    height:auto;
+    display:block;
+    margin:auto;
+}
+
+/* Sections */
+section{
+    margin:25px;
+    padding:25px;
+    background:rgba(255,255,255,0.92);
+    border-radius:12px;
+    box-shadow:0 0 15px gray;
+}
+
+h2{
+    color:#4B0082;
+    margin-bottom:15px;
+}
+
+/* Course Cards */
+.course-container{
+    display:flex;
+    justify-content:center;
+    align-items:stretch;
+    gap:25px;
+    flex-wrap:wrap;
+    margin-top:20px;
+}
+
+.course-card{
+    width:260px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px gray;
+    text-align:center;
+
+    display:flex;
+    flex-direction:column;
+}
+
+.course-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    display:block;
+}
+.course-card h3{
+    padding:10px;
+}
+
+.course-card p{
+    padding:10px;
+}
+
+/* Table */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:25px;
+}
+
+table,th,td{
+    border:1px solid black;
+}
+
+th{
+    background:#4B0082;
+    color:white;
+}
+
+th,td{
+    padding:12px;
+    text-align:center;
+}
+
+/* Faculty */
+.faculty-card{
+    background:#E6E6FA;
+    padding:15px;
+    margin:15px 0;
+    border-left:6px solid #4B0082;
+    border-radius:8px;
+}
+
+/* Form */
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input,select{
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #999;
+    border-radius:5px;
+}
+
+button{
+    background:#4B0082;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#6A0DAD;
+}
+
+/* Footer */
+footer{
+    background:rgba(0,0,0,0.85);
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎵 Harmony Music Academy 🎵</h1>
+    <p>Learn Music • Build Talent • Shine on Stage</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#faculty">Faculty</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<img src="banner.jpg" class="banner" alt="Music Academy Banner">
+
+<section id="home">
+    <h2>Welcome to Harmony Music Academy</h2>
+
+    <p>
+        Harmony Music Academy is dedicated to nurturing musical talent.
+        We offer professional training in Vocal Music, Guitar,
+        Keyboard, Violin and many other instruments. Our experienced
+        faculty guide students from beginner to advanced levels.
+    </p>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+
+    <p>
+        Established in 2015, Harmony Music Academy has trained hundreds
+        of students in classical and modern music. We conduct workshops,
+        concerts, competitions and cultural events to help students gain
+        confidence and stage experience.
+    </p>
+</section>
+
+<section id="courses">
+
+    <h2>Courses Offered</h2>
+
+    <div class="course-container">
+
+        <div class="course-card">
+            <img src="guitar.png" alt="Guitar">
+            <h3>Guitar</h3>
+            <p>Learn Acoustic and Electric Guitar.</p>
+        </div>
+
+        <div class="course-card">
+            <img src="keyboard.png" alt="Keyboard">
+            <h3>Keyboard</h3>
+            <p>Master Piano and Keyboard Skills.</p>
+        </div>
+
+        <div class="course-card">
+            <img src="vocal.png" alt="Vocal Music">
+            <h3>Vocal Music</h3>
+            <p>Classical and Contemporary Singing.</p>
+        </div>
+
+    </div>
+
+    <table>
+        <tr>
+            <th>Course</th>
+            <th>Duration</th>
+            <th>Fees</th>
+        </tr>
+
+        <tr>
+            <td>Vocal Music</td>
+            <td>6 Months</td>
+            <td>₹5000</td>
+        </tr>
+
+        <tr>
+            <td>Guitar</td>
+            <td>6 Months</td>
+            <td>₹6000</td>
+        </tr>
+
+        <tr>
+            <td>Keyboard</td>
+            <td>6 Months</td>
+            <td>₹6000</td>
+        </tr>
+
+        <tr>
+            <td>Violin</td>
+            <td>6 Months</td>
+            <td>₹5500</td>
+        </tr>
+    </table>
+
+</section>
+
+<section id="faculty">
+
+    <h2>Our Expert Faculty</h2>
+
+    <div class="faculty-card">
+        <h3>Mr. Rahul Sharma</h3>
+        <p>Senior Guitar Instructor – 10 Years Experience</p>
+    </div>
+
+    <div class="faculty-card">
+        <h3>Ms. Priya Rao</h3>
+        <p>Vocal Music Instructor – 8 Years Experience</p>
+    </div>
+
+    <div class="faculty-card">
+        <h3>Mr. Arjun Kumar</h3>
+        <p>Keyboard Instructor – 7 Years Experience</p>
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <h2>Contact Us</h2>
+
+    <p><strong>📞 Phone:</strong> +91 98765 43210</p>
+
+    <p><strong>📧 Email:</strong> harmonymusicacademy@gmail.com</p>
+
+    <p>
+        <strong>📍 Address:</strong><br>
+        Harmony Music Academy,<br>
+        MG Road, Bengaluru,<br>
+        Karnataka - 560001, India
+    </p>
+
+    <br>
+
+    <h2>Admission Form</h2>
+
+    <form>
+
+        <label>Student Name</label>
+        <input type="text" placeholder="Enter Your Name">
+
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter Your Email">
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter Your Phone Number">
+
+        <label>Select Course</label>
+
+        <select>
+            <option>Vocal Music</option>
+            <option>Guitar</option>
+            <option>Keyboard</option>
+            <option>Violin</option>
+        </select>
+
+        <button type="submit">Apply Now</button>
+
+    </form>
+
+</section>
+
+<footer>
+    <p>© 2026 Harmony Music Academy | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
